@@ -6,8 +6,8 @@ target folder, size, SHA256, licence gate and custom node package from OpenLayer
 
 | Field | Value |
 | --- | --- |
-| OpenLayer version | 0.41.0 |
-| OpenLayer commit | `aeebbbe4aa5bd3bdebca2e9b865e2a68dec29589` |
+| OpenLayer version | 0.50.0 |
+| OpenLayer commit | `f058a8c9f4b1bc13bcef309fab9fc8105813acb8` |
 | Upstream | https://github.com/MehranMarxian/OpenLayer |
 | Licence | MIT (OpenLayer) |
 
